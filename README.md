@@ -1,49 +1,45 @@
-# 🚀 Muhammad Ahmed
-### **Aspiring Data Scientist | BS Data Science Student**
+<p align="center">
+  <img src="assets/portrait-framed.svg" width="380" alt="Dot-matrix portrait of Muhammad Ahmed" />
+</p>
 
-Passionate about transforming raw data into actionable insights. Currently honing my expertise in Python, machine learning, and big data analytics through hands-on projects and industry-standard certifications.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/4hmed-n)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmednuman3044@gmail.com)
+<img src="assets/terminal-boot.svg" width="100%" alt="Animated terminal boot sequence introducing Muhammad Ahmed" />
 
 ---
 
-## 🛠️ Technical Stack
+## Featured projects
 
-| Category | Tools & Technologies |
+<table>
+  <thead>
+    <tr><th align="left">Project</th><th align="left">Description</th><th align="left">Stack</th><th align="center" width="110">Links</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><b>kfueit-tt</b></td><td>Timetable viewer for KFUEIT with class, teacher, course and room views, plus a free-room finder</td><td>HTML, JavaScript</td><td align="center" nowrap><a href="https://github.com/4hmed-n/kfueit-tt" title="Source code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github-light.svg" width="30" alt="Source code"></picture></a></td></tr>
+    <tr><td><b>Consolor</b></td><td>Apply color themes, blur and transparency to Windows CMD, PowerShell and Windows Terminal</td><td>Python</td><td align="center" nowrap><a href="https://github.com/4hmed-n/Consolor" title="Source code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github-light.svg" width="30" alt="Source code"></picture></a></td></tr>
+    <tr><td><b>Myo-AI</b></td><td>Multimodal fusion framework for cardiovascular risk stratification</td><td>Python, Jupyter</td><td align="center" nowrap><a href="https://colab.research.google.com/github/4hmed-n/Myo-AI/blob/main/Myo%20AI.ipynb" title="Open in Colab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/colab-dark.svg"><img src="assets/icons/colab-light.svg" width="30" alt="Open in Colab"></picture></a>&nbsp;<a href="https://github.com/4hmed-n/Myo-AI" title="Source code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github-light.svg" width="30" alt="Source code"></picture></a></td></tr>
+    <tr><td><b>React Portfolio</b></td><td>Interactive full-stack portfolio with a physics-based tech stack and glassmorphic UI</td><td>React, Vite, Tailwind, Matter.js</td><td align="center" nowrap><a href="https://react-frontend-production.vercel.app" title="Live demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/globe-dark.svg"><img src="assets/icons/globe-light.svg" width="30" alt="Live demo"></picture></a>&nbsp;<a href="https://github.com/4hmed-n/react-frontend-production" title="Source code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github-light.svg" width="30" alt="Source code"></picture></a></td></tr>
+    <tr><td><b>un-idle</b></td><td>Lightweight desktop utility that prevents system sleep, with idle detection, schedules and tray controls</td><td>Python</td><td align="center" nowrap><a href="https://github.com/4hmed-n/un-idle" title="Source code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github-light.svg" width="30" alt="Source code"></picture></a></td></tr>
+  </tbody>
+</table>
+
+---
+
+## Tech stack
+
+| Area | Tools |
 | :--- | :--- |
-| **Languages** | Python (Advanced), SQL |
-| **Data Analysis** | Pandas, NumPy, Scikit-learn, Dask |
-| **Visualization** | Matplotlib, Seaborn, Plotly |
-| **Big Data** | PySpark, BigQuery |
-| **Machine Learning** | TensorFlow, Keras, CNNs, Computer Vision |
+| **Languages** | Python, JavaScript, TypeScript, SQL, HTML |
+| **Web** | React, Next.js, Vite, Tailwind CSS, Three.js |
+| **Backend & Databases** | Node.js, PostgreSQL, Supabase, Docker, PM2 |
+| **AI & Automation** | Ollama, n8n |
+| **Data & ML** | Pandas, NumPy, scikit-learn, TensorFlow, Keras |
+| **Big Data & Visualization** | PySpark, Dask, BigQuery, Plotly, Jupyter |
+| **Tools** | Git, GitHub, Google Colab, Vercel, pnpm |
+| **Learning next** | Prisma, Zod, Redis, WebSockets, WebAssembly, WebGPU, Vitest, Playwright, pytest, GitHub Actions |
 
 ---
 
-## 📜 Professional Certifications
+## Connect
 
-* **Python for Data Science** | Cognitive Class (IBM)  
-    *Focus: Data structures, logic, and automated data collection.* [View Certificate](certificates/PythonDSCognitiveClass.pdf)
+I build full-stack web apps, AI features and automation for small teams.
 
-* **Data Analysis with Python** | Cognitive Class (IBM)  
-    *Focus: Wrangling, Exploratory Data Analysis (EDA), and Model Development.* [View Certificate](certificates/DataAnalysisWithPython_CognitiveClass.pdf)
-
----
-
-## 📈 Featured Projects
-
-* **Apple Leaf Disease Detection:** Developed a Deep Learning model using CNN architectures to identify diseases from leaf imagery.
-* **Big Data Analytics Lab:** Implemented large-scale data processing workflows using PySpark and Dask for efficient computation.
-
----
-
-## 🌱 Currently Expanding
-* **Deep Learning Architectures:** (MobileNetV2, InceptionV3, ResNet)
-* **Database Management:** Advanced SQL and DBMS optimization.
-* **Kaggle:** Actively participating in Tabular and Computer Vision competitions.
-
----
-
-## 📫 Get in Touch
-* **GitHub:** [github.com/4hmed-n](https://github.com/4hmed-n)
-* **Email:** [ahmednuman3044@gmail.com](mailto:ahmednuman3044@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/4hmed-n) [![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmednumandev@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat&logo=vercel&logoColor=white)](https://react-frontend-production.vercel.app)
