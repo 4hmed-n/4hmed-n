@@ -1,8 +1,17 @@
 <p align="center">
-  <img src="assets/portrait-framed.svg" width="380" alt="Dot-matrix portrait of Muhammad Ahmed" />
+  <img src="assets/portrait-framed.svg" width="220" alt="Dot-matrix portrait of Muhammad Ahmed" />
 </p>
 
-<img src="assets/terminal-boot.svg" width="100%" alt="Animated terminal boot sequence introducing Muhammad Ahmed" />
+<h1 align="center">Muhammad Ahmed</h1>
+
+<p align="center">
+  I build web apps and AI tools, and I'm currently going deep on backend, databases and TypeScript.
+</p>
+
+<p align="center">
+  <a href="https://react-frontend-production.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ahmednumandev@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
 ---
 
@@ -36,10 +45,3 @@
 | **Tools** | Git, GitHub, Google Colab, Vercel, pnpm |
 | **Learning next** | Prisma, Zod, Redis, WebSockets, WebAssembly, WebGPU, Vitest, Playwright, pytest, GitHub Actions |
 
----
-
-## Connect
-
-I build full-stack web apps, AI features and automation for small teams.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/4hmed-n) [![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmednumandev@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat&logo=vercel&logoColor=white)](https://react-frontend-production.vercel.app)
