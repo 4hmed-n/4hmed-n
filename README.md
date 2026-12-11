@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/portrait-framed.svg" width="220" alt="Dot-matrix portrait of Muhammad Ahmed" />
-</p>
-
 <h1 align="center">Muhammad Ahmed</h1>
 
 <p align="center">
