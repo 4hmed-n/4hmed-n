@@ -1,7 +1,21 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="" />
+  </picture>
+</p>
+
 <h1 align="center">Muhammad Ahmed</h1>
 
 <p align="center">
-  I build web apps and AI tools, and I'm currently going deep on backend, databases and TypeScript.
+  I build web apps and AI tools.
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
+    <img src="assets/focus-light.svg" height="22" alt="currently: backend, databases and TypeScript" />
+  </picture>
 </p>
 
 <p align="center">
@@ -9,9 +23,12 @@
   <a href="mailto:ahmednumandev@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <img src="assets/rule-light.svg" width="100%" height="2" alt="" />
+</picture>
 
-## Featured projects
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/glyph-projects-dark.svg"><img src="assets/icons/glyph-projects-light.svg" width="18" height="18" alt=""></picture> Featured projects
 
 <table>
   <thead>
@@ -26,9 +43,12 @@
   </tbody>
 </table>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+  <img src="assets/rule-light.svg" width="100%" height="2" alt="" />
+</picture>
 
-## Tech stack
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/glyph-stack-dark.svg"><img src="assets/icons/glyph-stack-light.svg" width="18" height="18" alt=""></picture> Tech stack
 
 | Area | Tools |
 | :--- | :--- |
@@ -39,5 +59,4 @@
 | **Data & ML** | Pandas, NumPy, scikit-learn, TensorFlow, Keras |
 | **Big Data & Visualization** | PySpark, Dask, BigQuery, Plotly, Jupyter |
 | **Tools** | Git, GitHub, Google Colab, Vercel, pnpm |
-| **Learning next** | Prisma, Zod, Redis, WebSockets, WebAssembly, WebGPU, Vitest, Playwright, pytest, GitHub Actions |
-
+| <picture><img src="assets/icons/pulse.svg" width="10" height="10" alt=""></picture> **Learning next** | Prisma, Zod, Redis, WebSockets, WebAssembly, WebGPU, Vitest, Playwright, pytest, GitHub Actions |
