@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 387 24" width="387" height="24" role="img" aria-label="currently: backend, databases and TypeScript">
+  <defs>
+    <clipPath id="type">
+      <rect x="0" y="0" width="387" height="24">
+        <animate attributeName="width" values="0;0;387" keyTimes="0;0.14;1" dur="2.6s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#type)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+    <text x="0" y="17" fill="#60A5FA" textLength="90" lengthAdjust="spacing">currently:</text>
+    <text x="99" y="17" fill="#94A3B8" textLength="288" lengthAdjust="spacing">backend &#183; databases &#183; TypeScript</text>
+  </g>
+  <rect x="387" y="4" width="2" height="16" fill="#60A5FA">
+    <animate attributeName="x" values="0;0;387" keyTimes="0;0.14;1" dur="2.6s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1.06s" begin="2.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
