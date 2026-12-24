@@ -19,13 +19,12 @@
     <path d="M60 0V84M120 0V84M180 0V84M240 0V84M300 0V84M360 0V84M420 0V84M480 0V84M540 0V84M600 0V84M660 0V84M720 0V84M780 0V84M840 0V84M900 0V84M960 0V84M1020 0V84M1080 0V84M1140 0V84"/>
   </g>
   <path d="M40 63H412a8 8 0 0 0 8-8V50a8 8 0 0 1 8-8H772a8 8 0 0 0 8-8V29a8 8 0 0 1 8-8H1140" fill="none" stroke="url(#trace)" stroke-width="1.5" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0">
-    <animate attributeName="stroke-dashoffset" values="1;0" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="1.8s" fill="freeze"/>
   </path>
   <circle cx="1140" cy="21" r="3.5" fill="#60A5FA">
-    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.93;1" dur="1.8s" fill="freeze"/>
   </circle>
   <circle cx="1140" cy="21" r="3.5" fill="none" stroke="#60A5FA" stroke-width="1.2" opacity="0">
-    <animate attributeName="r" values="3.5;11" dur="2.8s" begin="1.8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".5;0" dur="2.8s" begin="1.8s" repeatCount="indefinite"/>
   </circle>
-</svg>
+<style>@media (prefers-reduced-motion: no-preference){@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @keyframes ring{from{r:3.5px;opacity:.5}to{r:11px;opacity:0}}
+  path[pathLength]{animation:draw 1.8s cubic-bezier(.22,1,.36,1)}
+  circle:last-of-type{animation:ring 2.8s 1.8s 3}}</style></svg>

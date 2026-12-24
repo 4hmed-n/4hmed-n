@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 387 24" width="387" height="24" role="img" aria-label="currently: backend, databases and TypeScript">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 391 24" width="391" height="24" role="img" aria-label="currently: backend, databases and TypeScript">
   <defs>
     <clipPath id="type">
       <rect x="0" y="0" width="387" height="24">
-        <animate attributeName="width" values="0;0;387" keyTimes="0;0.14;1" dur="2.6s" fill="freeze"/>
       </rect>
     </clipPath>
   </defs>
@@ -11,7 +10,8 @@
     <text x="99" y="17" fill="#94A3B8" textLength="288" lengthAdjust="spacing">backend &#183; databases &#183; TypeScript</text>
   </g>
   <rect x="387" y="4" width="2" height="16" fill="#60A5FA">
-    <animate attributeName="x" values="0;0;387" keyTimes="0;0.14;1" dur="2.6s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1.06s" begin="2.6s" repeatCount="indefinite"/>
   </rect>
-</svg>
+<style>@media (prefers-reduced-motion: no-preference){@keyframes type{from{width:0}to{width:387px}}
+  @keyframes cursor{from{transform:translateX(-387px)}to{transform:translateX(0)}}
+  clipPath rect{animation:type 2s steps(43)}
+  svg>rect{animation:cursor 2s steps(43)}}</style></svg>
