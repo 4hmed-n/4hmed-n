@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="1000" height="268" role="img" aria-label="Muhammad Ahmed · 4hmed-n · Software developer · TypeScript and Python">
+<defs>
+<linearGradient id="base"><stop stop-color="#0b1525"/><stop offset="1" stop-color="#10253a"/></linearGradient>
+<linearGradient id="face" x2=".28" y2="1"><stop stop-color="#c9f6ff"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.25" fill="#29445c"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".4" stop-color="white"/></linearGradient>
+<mask id="right"><rect width="480" height="268" x="520" fill="url(#fade)"/></mask>
+</defs>
+<rect x="0.7" y="0.7" width="998.6" height="266.6" rx="22" fill="url(#base)" stroke="#253e54"/>
+<rect width="998" x="1" y="1" height="266" rx="22" fill="url(#dots)" mask="url(#right)"/>
+<path d="M629 52h48l77 43" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="629" cy="52" r="4" fill="#0b1525" stroke="#376488" stroke-width="2"/>
+<path d="M576 173h56l75 -42h65" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="576" cy="173" r="4" fill="#0b1525" stroke="#5eead4" stroke-width="2"/>
+<path d="M576 173h56l75 -42h65" fill="none" stroke="#5eead4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="current" pathLength="100"/>
+<path d="M610 224h62l55 -31" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="610" cy="224" r="4" fill="#0b1525" stroke="#376488" stroke-width="2"/>
+<path d="M943 42h-32l-61 34" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="943" cy="42" r="4" fill="#0b1525" stroke="#5eead4" stroke-width="2"/>
+<path d="M943 42h-32l-61 34" fill="none" stroke="#5eead4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="current" pathLength="100"/>
+<path d="M956 106h-36l-102 58" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="956" cy="106" r="4" fill="#0b1525" stroke="#376488" stroke-width="2"/>
+<path d="M957 201h-33l-55 -31" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="957" cy="201" r="4" fill="#0b1525" stroke="#5eead4" stroke-width="2"/>
+<path d="M957 201h-33l-55 -31" fill="none" stroke="#5eead4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="current" pathLength="100"/>
+<path d="M679 95l60 34" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="679" cy="95" r="4" fill="#0b1525" stroke="#376488" stroke-width="2"/>
+<path d="M929 230l-75 -42" fill="none" stroke="#376488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="929" cy="230" r="4" fill="#0b1525" stroke="#376488" stroke-width="2"/>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes connect{0%{stroke-dashoffset:116;opacity:0}20%,70%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}.current{animation:connect 2s ease-in-out both;stroke-dasharray:16 100}}.current{opacity:0}</style>
+<path d="M665,198 800,135 935,198 800,261Z" fill="none" stroke="#376488" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665,189 800,126 935,189 800,252Z" fill="none" stroke="#376488" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665,180 800,117 935,180 800,243Z" fill="#10253a" stroke="#376488" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M685 180l115 54 115 -54" fill="none" stroke="#5eead4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M803 143l-65 30 75 35 70 -32" fill="none" stroke="#376488" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<circle cx="685" cy="180" r="3" fill="#5eead4" stroke="none" stroke-width="1"/>
+<circle cx="915" cy="180" r="3" fill="#5eead4" stroke="none" stroke-width="1"/>
+<circle cx="800" cy="234" r="3" fill="#5eead4" stroke="none" stroke-width="1"/>
+<path d="M788,43.4 826,32 756,147 808,131.4 808,98.4 841,88.5 841,121.5 861,115.5 861,144.5 841,150.5 841,190.5 808,200.4 808,160.4 716,188 716,163Z" fill="#205180" stroke="#253e54" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M817,60.4 788,43.4 826,32 855,49Z" fill="#8ef5e1" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M785,164 756,147 808,131.4 837,148.4Z" fill="#8ef5e1" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M837,115.4 808,98.4 841,88.5 870,105.5Z" fill="#8ef5e1" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M870,138.5 841,121.5 861,115.5 890,132.5Z" fill="#8ef5e1" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M745,205 716,188 716,163 745,180Z" fill="#205180" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M745,180 716,163 788,43.4 817,60.4Z" fill="#2989bf" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M837,217.4 808,200.4 808,160.4 837,177.4Z" fill="#205180" stroke="#0b1525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M817,60.4 855,49 785,164 837,148.4 837,115.4 870,105.5 870,138.5 890,132.5 890,161.5 870,167.5 870,207.5 837,217.4 837,177.4 745,205 745,180Z" fill="url(#face)" stroke="#0b1525" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M54 48h32" fill="none" stroke="#5eead4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="101" y="55" fill="#8bcaff" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="23" font-weight="600" >4hmed-n</text>
+<text x="49" y="127" fill="#eff6ff" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.4">Muhammad Ahmed</text>
+<text x="54" y="172" fill="#afc6dc" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="450" >Software developer</text>
+<path d="M53 207v12m0 -4q12 0 12 -8" fill="none" stroke="#5eead4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><circle cx="53" cy="205" r="2.5" fill="#0b1525" stroke="#5eead4" stroke-width="2"/><circle cx="53" cy="221" r="2.5" fill="#0b1525" stroke="#5eead4" stroke-width="2"/><circle cx="65" cy="205" r="2.5" fill="#0b1525" stroke="#5eead4" stroke-width="2"/>
+<text x="80" y="222" fill="#afc6dc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="500" >TypeScript</text><circle cx="222" cy="215" r="2.5" fill="#8bcaff" stroke="none" stroke-width="1"/><text x="240" y="222" fill="#afc6dc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="500" >Python</text>
+</svg>
