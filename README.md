@@ -1,79 +1,49 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg"><img src="assets/masthead-light.svg" width="100%" alt="Muhammad Ahmed · 4hmed-n · Software developer working in TypeScript and Python"></picture>
+<h1 align="center">Muhammad Ahmed</h1>
+
+<p align="center">I build browser games, explore 3D graphics, and experiment with audio and machine learning.</p>
 
 <p align="center">
-  I build browser tools, multiplayer games, and experiments in search.
+  <a href="https://react-frontend-production.vercel.app">Portfolio</a> &nbsp; · &nbsp;
+  <a href="mailto:ahmednumandev@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://github.com/4hmed-n/4hmed-n/blob/profile-activity/README.md">Weekly stats</a>
 </p>
-<p align="center">
-  <a href="https://react-frontend-production.vercel.app">Portfolio ↗</a> &nbsp; · &nbsp; <a href="mailto:ahmednumandev@gmail.com">Email</a>
-</p>
 
-## Selected projects
+## What does a codebase look like?
 
-<a href="https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg"><img src="assets/city-light.svg" width="100%" alt="Explore Repo City · 45 source files mapped as buildings in five districts"></picture></a>
+I built [Repo City](https://github.com/4hmed-n/repo-city) to find out. Folders become neighborhoods and files become buildings. Pick a building to read the code inside.
 
-[Repo City](https://github.com/4hmed-n/repo-city) draws its own source tree as a city. Each building is a file. Height shows file size, and color groups files by folder.
-
-[Explore ↗](https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city) &nbsp; · &nbsp; [Water](https://github.com/4hmed-n/repo-city/blob/main/src/scene/waterShader.ts) &nbsp; · &nbsp; [Layout](https://github.com/4hmed-n/repo-city/blob/main/src/core/layout.ts) &nbsp; · &nbsp; [Code panel](https://github.com/4hmed-n/repo-city/blob/main/src/ui/codePanel.ts)
-
-<table>
-  <tr>
-    <td align="center" width="22%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tinyworld-dark.svg"><img src="assets/tinyworld-light.svg" width="114" alt=""></picture></td>
-    <td><strong><a href="https://github.com/4hmed-n/tinyworld">Tinyworld</a></strong> &nbsp; · &nbsp; <a href="https://4hmed-n.github.io/tinyworld/">Play&nbsp;↗</a><br>
-      Race up to three friends for gold on a new island every two minutes.<br>
-      <sub>Three.js · WebSockets</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="22%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pollstack-dark.svg"><img src="assets/pollstack-light.svg" width="114" alt=""></picture></td>
-    <td><strong><a href="https://github.com/4hmed-n/pollstack">Pollstack</a></strong> &nbsp; · &nbsp; <a href="https://4hmed-n.github.io/pollstack/new/">Create&nbsp;↗</a><br>
-      Watch votes come in across devices, with one vote per account or invitation.<br>
-      <sub>Next.js · TypeScript</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="22%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pitchline-dark.svg"><img src="assets/pitchline-light.svg" width="114" alt=""></picture></td>
-    <td><strong><a href="https://github.com/4hmed-n/pitchline">Pitchline</a></strong> &nbsp; · &nbsp; <a href="https://4hmed-n.github.io/pitchline/">Try it&nbsp;↗</a><br>
-      See where your pitch drifts from a reference, even at a different tempo.<br>
-      <sub>Web Audio · Dynamic time warping</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="22%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/retrieval-dark.svg"><img src="assets/retrieval-light.svg" width="114" alt=""></picture></td>
-    <td><strong><a href="https://github.com/4hmed-n/retrieval-lab">Retrieval Lab</a></strong> &nbsp; · &nbsp; <a href="https://github.com/4hmed-n/retrieval-lab#methods">Methods&nbsp;↗</a><br>
-      Compare keyword, vector and hybrid search on the same query.<br>
-      <sub>Python · NumPy</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="22%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/filebox-dark.svg"><img src="assets/filebox-light.svg" width="114" alt=""></picture></td>
-    <td><strong><a href="https://github.com/4hmed-n/filebox">Filebox</a></strong> &nbsp; · &nbsp; <a href="https://4hmed-n.github.io/filebox/">Open&nbsp;↗</a><br>
-      Eight tools for working with files locally in your browser.<br>
-      <sub>TypeScript · Web Workers</sub></td>
-  </tr>
-</table>
+[Walk through Repo City’s own source](https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city)
 
 <details>
-<summary>More projects</summary>
+<summary>Three places to start in the code</summary>
 
-- [KFUEIT timetable](https://github.com/4hmed-n/kfueit-tt) — Find a class, teacher or free room.
-- [Consolor](https://github.com/4hmed-n/Consolor) — Customize the appearance of Windows terminals.
-- [Myo-AI](https://github.com/4hmed-n/Myo-AI) — Explore multimodal cardiovascular risk modeling in a [Colab notebook](https://colab.research.google.com/github/4hmed-n/Myo-AI/blob/main/Myo%20AI.ipynb).
-- [Portfolio](https://github.com/4hmed-n/react-frontend-production) — Interact with a physics simulation of my tools.
-- [un-idle](https://github.com/4hmed-n/un-idle) — Schedule when a Windows desktop stays awake.
+- [Street layout](https://github.com/4hmed-n/repo-city/blob/main/src/core/layout.ts) — How a directory tree becomes a city map.
+- [Water shader](https://github.com/4hmed-n/repo-city/blob/main/src/scene/waterShader.ts) — How ripples catch the sun and reflect the sky.
+- [Camera flight](https://github.com/4hmed-n/repo-city/blob/main/src/scene/cameraFlight.ts) — How the camera travels between buildings.
 
 </details>
 
-## Tools
+## Try in your browser
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typescript-dark.svg"><img src="assets/icons/typescript-light.svg" width="82" alt="TypeScript"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg"><img src="assets/icons/python-light.svg" width="82" alt="Python"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg"><img src="assets/icons/react-light.svg" width="82" alt="React"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextdotjs-dark.svg"><img src="assets/icons/nextdotjs-light.svg" width="82" alt="Next.js"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/threedotjs-dark.svg"><img src="assets/icons/threedotjs-light.svg" width="82" alt="Three.js"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodedotjs-dark.svg"><img src="assets/icons/nodedotjs-light.svg" width="82" alt="Node.js"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/postgresql-dark.svg"><img src="assets/icons/postgresql-light.svg" width="82" alt="PostgreSQL"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/docker-dark.svg"><img src="assets/icons/docker-light.svg" width="82" alt="Docker"></picture>
-</p>
+| Project | What you can do | Source |
+| --- | --- | --- |
+| [Tinyworld](https://4hmed-n.github.io/tinyworld/) | Race friends for gold on a shared island. | [Code](https://github.com/4hmed-n/tinyworld) |
+| [Pitchline](https://4hmed-n.github.io/pitchline/) | Compare pitch across recordings at different tempos. | [Code](https://github.com/4hmed-n/pitchline) |
+| [Seven Days](https://4hmed-n.github.io/sevendays/) | Explore 13 scenes with glass, waves, swarms and orbits. | [Code](https://github.com/4hmed-n/sevendays) |
+| [MeshDiet](https://4hmed-n.github.io/meshdiet/) | Inspect a 3D model and reduce its file size. | [Code](https://github.com/4hmed-n/meshdiet) |
+| [Pollstack](https://4hmed-n.github.io/pollstack/new/) | Share a survey and follow results across devices. | [Code](https://github.com/4hmed-n/pollstack) |
+| [Filebox](https://4hmed-n.github.io/filebox/) | Work with PDFs, images and data without uploading them. | [Code](https://github.com/4hmed-n/filebox) |
+
+## Search and machine learning
+
+- **[Retrieval Lab](https://github.com/4hmed-n/retrieval-lab)** — How do keyword, vector and hybrid search rank results for the same query?
+- **[ReliaBench](https://github.com/4hmed-n/reliabench)** — Does a language model change its answer when you rephrase the question?
+- **[Myo-AI](https://github.com/4hmed-n/Myo-AI)** — How can a model combine different types of data to estimate cardiovascular risk?
 
 <details>
-<summary>Full toolkit</summary>
+<summary>More projects and tools</summary>
+
+[Campus timetable](https://github.com/4hmed-n/kfueit-tt) · [Terminal themes](https://github.com/4hmed-n/Consolor) · [MCP scanner](https://github.com/4hmed-n/mcpscan) · [Desktop utility](https://github.com/4hmed-n/un-idle) · [Portfolio source](https://github.com/4hmed-n/react-frontend-production)
 
 | Area | Tools |
 | :--- | :--- |
@@ -89,8 +59,28 @@
 
 ## GitHub activity
 
-<a href="https://github.com/4hmed-n?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4hmed-n/4hmed-n/profile-activity/activity-dark.svg"><img src="https://raw.githubusercontent.com/4hmed-n/4hmed-n/profile-activity/activity-light.svg" width="100%" alt="GitHub contributions over the last 52 weeks, one column per week"></picture></a>
+**602 contributions** · **574 commits** · **11 pull requests**<br>
+1 Jan – 23 Dec 2026 · [Latest weekly report](https://github.com/4hmed-n/4hmed-n/blob/profile-activity/README.md)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/end-dark.svg"><img src="assets/end-light.svg" width="100%" alt=""></picture>
+<details>
+<summary>Monthly contributions and commit graph</summary>
 
-<!-- Technology marks from Simple Icons v16.41.0 (CC0). https://simpleicons.org/ -->
+The first column counts all contributions. The bars show commits.
+
+```text
+     All   Commits
+Jan   80     72  ██▉
+Feb  296    295  ████████████
+Mar    0      0
+Apr    0      0
+May    0      0
+Jun    1      1  ▏
+Jul    0      0
+Aug    0      0
+Sep    0      0
+Oct    0      0
+Nov   17     15  ▋
+Dec  208    191  ███████▊
+```
+
+</details>

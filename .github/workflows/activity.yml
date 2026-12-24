@@ -22,17 +22,17 @@ jobs:
         with:
           ref: profile-activity
           path: output
-      - name: Render both themes
+      - name: Build the Markdown report
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/activity.py output
-      - name: Publish only the two charts
+      - name: Publish the text report
         working-directory: output
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add activity-dark.svg activity-light.svg
+          git add README.md
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh activity charts"
+            git commit -m "Refresh the contribution and commit report"
             git push origin HEAD:refs/heads/profile-activity
           fi

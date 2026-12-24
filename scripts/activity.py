@@ -1,84 +1,118 @@
-"""Render 52 weeks of GitHub contributions. Needs Python 3 and authenticated gh."""
-from datetime import date, timedelta
-import json
-import math
+"""Build the text-only activity report from GitHub's contribution records."""
+from collections import Counter
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+import json
 import subprocess
 import sys
-from xml.etree import ElementTree as ET
 
-QUERY = """
-query($who:String!) {
-  user(login:$who) {
-    contributionsCollection {
-      contributionCalendar {
-        weeks { contributionDays { date contributionCount } }
+
+def month_start(day, delta):
+    year, month = divmod(day.year * 12 + day.month - 1 + delta, 12)
+    return day.replace(year=year, month=month + 1, day=1)
+
+
+def fetch(end):
+    months = [month_start(end, i) for i in range(-11, 1)]
+    # Count commit contributions separately from the wider contribution calendar.
+    fields = []
+    for i, start in enumerate(months):
+        stop = min(month_start(start, 1) - timedelta(days=1), end)
+        fields.append(f'm{i}: contributionsCollection(from:"{start}T00:00:00Z",'
+                      f'to:"{stop}T23:59:59Z") {{ totalCommitContributions }}')
+    query = """
+    query {
+      user(login:"4hmed-n") {
+        period: contributionsCollection(from:"STARTT00:00:00Z",to:"ENDT23:59:59Z") {
+          totalCommitContributions totalPullRequestContributions
+          totalRepositoryContributions totalIssueContributions
+          totalPullRequestReviewContributions
+          contributionCalendar {
+            totalContributions
+            weeks { contributionDays { date contributionCount } }
+          }
+        }
+        repositories(privacy:PUBLIC,ownerAffiliations:OWNER,first:100,isFork:false) {
+          totalCount
+          nodes { primaryLanguage { name } }
+        }
+        MONTHS
       }
-    }
-  }
-}
+    }""".replace("START", str(months[0])).replace("END", str(end)).replace("MONTHS", "\n".join(fields))
+    result = subprocess.check_output(["gh", "api", "graphql", "--input", "-"],
+                                     input=json.dumps({"query": query}).encode())
+    return months, json.loads(result)["data"]["user"]
+
+
+def bar(n, peak, width=14):
+    if not n:
+        return ""
+    units = max(1, round(8 * width * n / peak))
+    return "█" * (units // 8) + " ▏▎▍▌▋▊▉"[units % 8].strip()
+
+
+def report(end, months, user):
+    period = user["period"]
+    calendar = period["contributionCalendar"]
+    start = months[0]
+    days = [(d["date"], d["contributionCount"]) for w in calendar["weeks"]
+            for d in w["contributionDays"] if str(start) <= d["date"] <= str(end)]
+    expected = [str(start + timedelta(days=i)) for i in range((end - start).days + 1)]
+    if [d for d, _ in days] != expected or sum(n for _, n in days) != calendar["totalContributions"]:
+        raise ValueError("Incomplete contribution calendar")
+    counts = Counter()
+    active = streak = longest = 0
+    for day, n in days:
+        counts[day[:7]] += n
+        active += bool(n)
+        streak = streak + 1 if n else 0
+        longest = max(longest, streak)
+    commits = [user[f"m{i}"]["totalCommitContributions"] for i in range(12)]
+    if sum(commits) != period["totalCommitContributions"]:
+        raise ValueError("Monthly commit totals disagree with GitHub")
+    span = f"{start:%d %b %Y} – {end:%d %b %Y}"
+    totals = [counts[str(m)[:7]] for m in months]
+    def chart(series):
+        return "\n".join(f"{month:%b}  {n:>4}  {bar(n, max(series), 16)}".rstrip()
+                         for month, n in zip(months, series))
+    summary = (f"**{sum(totals):,} contributions** · **{sum(commits):,} commits** · "
+               f"**{period['totalPullRequestContributions']:,} pull requests**")
+    detail = f"""# GitHub activity
+
+[Ahmed](https://github.com/4hmed-n) · {span} · UTC
+
+{summary}
+
+**{active} active days** · Longest streak of {longest} days · {period['totalRepositoryContributions']} repositories created
+
+## Contributions by month
+
+```text
+{chart(totals)}
+```
+
+## Commits by month
+
+```text
+{chart(commits)}
+```
+
+GitHub counts commits as one kind of contribution. The last month runs through {end:%d %B}.
+
+## Public repositories by primary language
+
 """
-
-
-def calendar():
-    response = subprocess.check_output([
-        "gh", "api", "graphql", "-f", "query=" + QUERY, "-f", "who=4hmed-n"
-    ])
-    collection = json.loads(response)["data"]["user"]["contributionsCollection"]
-    days = [(date.fromisoformat(d["date"]), d["contributionCount"])
-            for w in collection["contributionCalendar"]["weeks"]
-            for d in w["contributionDays"]][-364:]
-    if len(days) != 364 or any(day != days[0][0] + timedelta(days=i)
-                               or not isinstance(n, int) or n < 0
-                               for i, (day, n) in enumerate(days)):
-        raise ValueError("Incomplete or invalid contribution calendar")
-    return days
-
-
-def draw(days, dark):
-    bg, line, ink, text, pad, tones = (
-        ("#0b1525", "#28465f", "#e8f3ff", "#afc6dc", "#345573",
-         ["#588ec9", "#77bfff", "#49cabe", "#80f9d9"])
-        if dark else
-        ("#f7fbff", "#c5daea", "#132f48", "#446279", "#bdd4e5",
-         ["#609eda", "#307bc3", "#009b93", "#006859"])
-    )
-    total = sum(n for _, n in days)
-    span = f"{days[0][0]:%d %b %Y} - {days[-1][0]:%d %b %Y}"
-    svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" '
-        'viewBox="0 0 1000 160" role="img">',
-        f'<title>{total:,} contributions from {span}. One column per week.</title>',
-        f'<rect x="1" y="1" width="998" height="158" rx="19" stroke="{line}" fill="{bg}"/>',
-        '<g font-family="Segoe UI, Arial, sans-serif">',
-        f'<text x="32" y="66" font-size="48" font-weight="700" fill="{ink}">{total:,}</text>',
-        f'<text x="34" y="98" font-size="24" fill="{ink}">contributions</text>',
-        f'<text x="34" y="130" font-size="20" fill="{text}">{days[0][0]:%b %Y} – {days[-1][0]:%b %Y}</text></g>',
-    ]
-    # Route the seven weekday traces from the left pads to a 52-column board.
-    for row in range(7):
-        y = 35 + 15 * row
-        start = 80 + 8 * (row - 3)
-        x = 260 + 9 * (3 - abs(row - 3))
-        svg.append(f'<path d="M{x} {start}h14L317 {y}H973" stroke="{line}" '
-                   'stroke-width="1.6" fill="none"/>')
-        svg.append(f'<circle cx="{x}" cy="{start}" r="3" fill="{tones[1]}"/>')
-    for i, (day, n) in enumerate(days):
-        x, y = 328 + (i // 7) * 12.5, 35 + (i % 7) * 15
-        color = tones[min(3, int(math.log2(n)))] if n else pad
-        r = 4.9 if n else 2.3
-        svg.append(f'<circle cx="{x:g}" cy="{y}" r="{r}" fill="{color}">'
-                   f'<title>{day} · {n}</title></circle>')
-    svg.append("</svg>")
-    result = "\n".join(svg) + "\n"
-    ET.fromstring(result)
-    return result
+    repos = user["repositories"]
+    if len(repos["nodes"]) != repos["totalCount"]:
+        raise ValueError("Incomplete repository list")
+    langs = Counter((r["primaryLanguage"] or {}).get("name", "Unclassified") for r in repos["nodes"])
+    for lang, count in sorted(langs.items(), key=lambda item: (-item[1], item[0])):
+        detail += f"- **{lang}** · {count}\n"
+    detail += "\nCounts exclude forks. The report refreshes every Monday.\n"
+    return detail
 
 
 if __name__ == "__main__":
-    out = Path(sys.argv[1])
-    out.mkdir(parents=True, exist_ok=True)
-    days = calendar()
-    for theme in ("light", "dark"):
-        (out / f"activity-{theme}.svg").write_text(draw(days, theme == "dark"), encoding="utf-8")
-    print("Rendered", len(days), "days through", days[-1][0])
+    yesterday = datetime.now(timezone.utc).date() - timedelta(days=1)
+    text = report(yesterday, *fetch(yesterday))
+    (Path(sys.argv[1]) / "README.md").write_text(text, encoding="utf-8")
