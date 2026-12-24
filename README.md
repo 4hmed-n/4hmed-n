@@ -2,11 +2,9 @@
 
 [Ahmed](https://github.com/4hmed-n) · 01 Jan 2026 – 23 Dec 2026 · UTC
 
-| Contributions | Commits | Pull requests |
-| ---: | ---: | ---: |
-| 602 | 574 | 11 |
+**602 contributions** · **574 commits** · **11 pull requests**
 
-**31 active days** · Longest streak of 9 days · 17 repositories created
+**33 active days** · Longest streak of 10 days · 17 repositories created
 
 ## Contributions by month
 
