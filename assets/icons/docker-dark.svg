@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 78" width="92" height="78" role="img" aria-label="Docker">
+<g transform="translate(28 10) scale(1.5)"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" fill="#afc6dc" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" /></g><text x="46" y="68" fill="#eff6ff" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Docker</text>
+</svg>

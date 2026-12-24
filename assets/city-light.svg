@@ -1,57 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-label="Repo City mapped from its own source files."><rect width="1080" height="300" rx="16" fill="#eef5fa"/>
-<path d="M520 -360l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -360l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -330l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -330l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -300l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -300l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -270l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -270l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -240l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -240l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -210l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -210l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -180l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -180l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -150l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -150l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -120l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -120l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -90l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -90l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -60l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -60l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -30l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 -30l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 0l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 0l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 30l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 30l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 60l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 60l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 90l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 90l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 120l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 120l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 150l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 150l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 180l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 180l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 210l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 210l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 240l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 240l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 270l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 270l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 300l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 300l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 330l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 330l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 360l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 360l600 300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 390l600 -300" stroke="#d5e4ee" fill="none"/>
-<path d="M520 390l600 300" stroke="#d5e4ee" fill="none"/>
-<g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="104" font-size="45" font-weight="700" fill="#102d44" letter-spacing="-1.6">Repo City</text><text x="50" y="148" font-size="24" fill="#405b73">45 files  /  5 districts</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-label="Repo City mapped from its own source files."><rect x="1" y="1" width="1078" height="298" stroke="#cedfeb" rx="20" fill="#f7fbff"/>
+<defs><clipPath id="bounds"><rect width="1078" height="298" x="1" y="1" rx="20"/></clipPath></defs><g clip-path="url(#bounds)"><path d="M520 -360l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -360l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -330l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -330l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -300l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -300l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -270l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -270l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -240l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -240l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -210l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -210l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -180l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -180l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -150l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -150l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -120l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -120l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -90l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -90l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -60l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -60l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -30l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 -30l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 0l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 0l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 30l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 30l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 60l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 60l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 90l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 90l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 120l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 120l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 150l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 150l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 180l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 180l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 210l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 210l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 240l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 240l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 270l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 270l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 300l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 300l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 330l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 330l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 360l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 360l600 300" stroke="#cedfeb" fill="none"/>
+<path d="M520 390l600 -300" stroke="#cedfeb" fill="none"/>
+<path d="M520 390l600 300" stroke="#cedfeb" fill="none"/>
+</g><g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="104" font-size="45" font-weight="700" fill="#102d44" letter-spacing="-1.6">Repo City</text><text x="50" y="148" font-size="27" fill="#405e78">45 files  /  5 districts</text></g>
 <g class="blocks"><g transform="translate(806 78)"><title>src/scene/art.ts</title><path fill="#4994d4" d="M-21 0l21 10.5v-50l-21 -10.5Z"/><path fill="#28639f" d="M0 10.5l21 -10.5v-50l-21 10.5Z"/><path fill="#a7dfff" d="M-21 -50l21 -10.5l21 10.5l-21 10.5Z"/>
 <path d="M-16 -7l11 5.5" stroke="#a7dfff" stroke-width="2" opacity=".6"/>
 <path d="M-16 -16l11 5.5" stroke="#a7dfff" stroke-width="2" opacity=".6"/>
@@ -323,4 +323,4 @@
 <path d="M-16 -16l11 5.5" stroke="#f7cc97" stroke-width="2" opacity=".6"/>
 <path d="M-16 -25l11 5.5" stroke="#f7cc97" stroke-width="2" opacity=".6"/>
 </g>
-</g><style>@media (prefers-reduced-motion: no-preference){@keyframes track{0%,29%{opacity:1}33.333%,96%{opacity:0}100%{opacity:1}} @keyframes rise{from{transform:translateY(10px);opacity:.25}to{transform:translateY(0);opacity:1}}.f0{animation:track 15s -15s linear infinite}.f1{animation:track 15s -10s linear infinite}.f2{animation:track 15s -5s linear infinite}.blocks{animation:rise .8s ease-out both}}</style><g class="f0" opacity="1"><rect x="49" y="212" width="5" height="25" rx="2" fill="#62baf9"/><text x="68" y="232" font-family="Consolas,monospace" font-size="21" fill="#16334d">scene/waterShader.ts</text><path d="M832.0 111.0v-20" stroke="#16334d" stroke-width="2"/><circle cx="832.0" cy="91.0" r="7" fill="#62baf9" stroke="#16334d" stroke-width="2"/></g><g class="f1" opacity="0"><rect x="49" y="212" width="5" height="25" rx="2" fill="#a19aff"/><text x="68" y="232" font-family="Consolas,monospace" font-size="21" fill="#16334d">core/layout.ts</text><path d="M924.3 117.15v-20" stroke="#16334d" stroke-width="2"/><circle cx="924.3" cy="97.15" r="7" fill="#a19aff" stroke="#16334d" stroke-width="2"/></g><g class="f2" opacity="0"><rect x="49" y="212" width="5" height="25" rx="2" fill="#39cbbb"/><text x="68" y="232" font-family="Consolas,monospace" font-size="21" fill="#16334d">ui/codePanel.ts</text><path d="M661.7 117.15v-20" stroke="#16334d" stroke-width="2"/><circle cx="661.7" cy="97.15" r="7" fill="#39cbbb" stroke="#16334d" stroke-width="2"/></g></svg>
+</g><style>@media (prefers-reduced-motion: no-preference){@keyframes track{0%,29%{opacity:1}33.333%,96%{opacity:0}100%{opacity:1}} .f0{animation:track 15s -15s linear infinite}.f1{animation:track 15s -10s linear infinite}.f2{animation:track 15s -5s linear infinite}}</style><g class="f0" opacity="1"><rect x="49" y="212" width="5" height="25" rx="2" fill="#62baf9"/><text x="68" y="232" font-family="Consolas,monospace" font-size="24" fill="#16334d">scene/waterShader.ts</text><path d="M832.0 111.0v-20" stroke="#16334d" stroke-width="2"/><circle cx="832.0" cy="91.0" r="7" fill="#62baf9" stroke="#16334d" stroke-width="2"/></g><g class="f1" opacity="0"><rect x="49" y="212" width="5" height="25" rx="2" fill="#a19aff"/><text x="68" y="232" font-family="Consolas,monospace" font-size="24" fill="#16334d">core/layout.ts</text><path d="M924.3 117.15v-20" stroke="#16334d" stroke-width="2"/><circle cx="924.3" cy="97.15" r="7" fill="#a19aff" stroke="#16334d" stroke-width="2"/></g><g class="f2" opacity="0"><rect x="49" y="212" width="5" height="25" rx="2" fill="#39cbbb"/><text x="68" y="232" font-family="Consolas,monospace" font-size="24" fill="#16334d">ui/codePanel.ts</text><path d="M661.7 117.15v-20" stroke="#16334d" stroke-width="2"/><circle cx="661.7" cy="97.15" r="7" fill="#39cbbb" stroke="#16334d" stroke-width="2"/></g></svg>
