@@ -6,7 +6,7 @@
 <h1 align="center">Muhammad Ahmed</h1>
 
 <p align="center">
-  I build browser games, 3D worlds and tools for working with sound and data.
+  I build web applications, interactive experiences, and tools that bring together design, data, and technology.
 </p>
 
 <p align="center">
@@ -17,16 +17,26 @@
 
 ## Projects
 
-- [Repo City](https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city) — Walk through a codebase and open files inside buildings.
-- [Tinyworld](https://4hmed-n.github.io/tinyworld/) — Race friends for gold on a shared island.
-- [Pitchline](https://4hmed-n.github.io/pitchline/) — Compare pitch across recordings at different tempos.
-- [Pollstack](https://4hmed-n.github.io/pollstack/new/) — Share a survey and follow responses across devices.
-- [Retrieval Lab](https://github.com/4hmed-n/retrieval-lab) — Compare keyword and vector search on the same queries.
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [Repo City](https://github.com/4hmed-n/repo-city) | Explore a repository as a city. Open a building to read its source file. [Explore](https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city) | Three.js, TypeScript |
+| [Tinyworld](https://github.com/4hmed-n/tinyworld) | Race up to three friends for gold on a new island each round. [Play](https://4hmed-n.github.io/tinyworld/) | Three.js, WebSockets |
+| [Pitchline](https://github.com/4hmed-n/pitchline) | Compare pitch across two recordings, even at different tempos. [Try it](https://4hmed-n.github.io/pitchline/) | Web Audio, TypeScript |
+| [Pollstack](https://github.com/4hmed-n/pollstack) | Share surveys, limit repeat votes and track responses across devices. [Create](https://4hmed-n.github.io/pollstack/new/) | Next.js, Cloudflare D1 |
+| [Retrieval Lab](https://github.com/4hmed-n/retrieval-lab) | Compare keyword, vector and hybrid search on the same queries. [Methods](https://github.com/4hmed-n/retrieval-lab#methods) | Python, NumPy |
 
 <details>
-<summary>More projects</summary>
+<summary>7 more projects</summary>
 
-[Seven Days](https://4hmed-n.github.io/sevendays/) · [MeshDiet](https://4hmed-n.github.io/meshdiet/) · [Filebox](https://4hmed-n.github.io/filebox/) · [Myo-AI](https://github.com/4hmed-n/Myo-AI) · [ReliaBench](https://github.com/4hmed-n/reliabench) · [MCPScan](https://github.com/4hmed-n/mcpscan) · [Consolor](https://github.com/4hmed-n/Consolor)
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [Seven Days](https://github.com/4hmed-n/sevendays) | Explore 13 interactive scenes with glass, waves and flocks. [Explore](https://4hmed-n.github.io/sevendays/) | Three.js, shaders |
+| [MeshDiet](https://github.com/4hmed-n/meshdiet) | Inspect geometry and textures, then compress a 3D model. [Try it](https://4hmed-n.github.io/meshdiet/) | Three.js, glTF |
+| [Filebox](https://github.com/4hmed-n/filebox) | Merge PDFs, resize images and compare text without uploading files. [Open](https://4hmed-n.github.io/filebox/) | TypeScript, Web Workers |
+| [Myo-AI](https://github.com/4hmed-n/Myo-AI) | Study how combining patient data affects cardiovascular risk estimates. [Notebook](https://colab.research.google.com/github/4hmed-n/Myo-AI/blob/main/Myo%20AI.ipynb) | Python, Jupyter |
+| [ReliaBench](https://github.com/4hmed-n/reliabench) | Measure how often a language model changes its answer after rephrasing a question. | Python |
+| [MCPScan](https://github.com/4hmed-n/mcpscan) | Check MCP server code and export findings to GitHub code scanning. | TypeScript, SARIF |
+| [Consolor](https://github.com/4hmed-n/Consolor) | Customize Windows terminals with themes, transparency and blur. | Python, Windows |
 
 </details>
 
