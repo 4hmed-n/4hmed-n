@@ -10,8 +10,8 @@
       <rect width="1200" height="84" fill="url(#gridFade)"/>
     </mask>
     <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="40" x2="220" y1="0" y2="0">
-      <stop offset="0" stop-color="#60A5FA" stop-opacity="0"/>
-      <stop offset="1" stop-color="#60A5FA" stop-opacity="1"/>
+      <stop offset="0" stop-color="#3FB950" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3FB950" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g mask="url(#fade)" fill="none" stroke="#E2E8F0" stroke-opacity=".07" stroke-width="1">
@@ -20,9 +20,9 @@
   </g>
   <path d="M40 63H412a8 8 0 0 0 8-8V50a8 8 0 0 1 8-8H772a8 8 0 0 0 8-8V29a8 8 0 0 1 8-8H1140" fill="none" stroke="url(#trace)" stroke-width="1.5" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0">
   </path>
-  <circle cx="1140" cy="21" r="3.5" fill="#60A5FA">
+  <circle cx="1140" cy="21" r="3.5" fill="#3FB950">
   </circle>
-  <circle cx="1140" cy="21" r="3.5" fill="none" stroke="#60A5FA" stroke-width="1.2" opacity="0">
+  <circle cx="1140" cy="21" r="3.5" fill="none" stroke="#3FB950" stroke-width="1.2" opacity="0">
   </circle>
 <style>@media (prefers-reduced-motion: no-preference){@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
   @keyframes ring{from{r:3.5px;opacity:.5}to{r:11px;opacity:0}}

@@ -1,0 +1,38 @@
+name: Hourly profile graphs
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    if: github.repository == '4hmed-n/4hmed-n' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: profile-activity
+          path: output
+      - name: Render the contribution calendar and activity breakdown
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/graphs.py output
+      - name: Publish only changed charts
+        working-directory: output
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile-night-green.svg activity-dark.svg activity-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile charts"
+            git push origin HEAD:refs/heads/profile-activity
+          fi

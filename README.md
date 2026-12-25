@@ -1,6 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="">
+</picture>
+
 <h1 align="center">Muhammad Ahmed</h1>
 
-<p align="center">I build browser games, explore 3D graphics, and experiment with audio and machine learning.</p>
+<p align="center">
+  I build browser games, 3D worlds and tools for working with sound and data.
+</p>
 
 <p align="center">
   <a href="https://react-frontend-production.vercel.app">Portfolio</a> &nbsp; · &nbsp;
@@ -8,79 +15,67 @@
   <a href="https://github.com/4hmed-n/4hmed-n/blob/profile-activity/README.md">Weekly stats</a>
 </p>
 
-## What does a codebase look like?
+## Projects
 
-I built [Repo City](https://github.com/4hmed-n/repo-city) to find out. Folders become neighborhoods and files become buildings. Pick a building to read the code inside.
-
-[Walk through Repo City’s own source](https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city)
+- [Repo City](https://4hmed-n.github.io/repo-city/?a=4hmed-n/repo-city) — Walk through a codebase and open files inside buildings.
+- [Tinyworld](https://4hmed-n.github.io/tinyworld/) — Race friends for gold on a shared island.
+- [Pitchline](https://4hmed-n.github.io/pitchline/) — Compare pitch across recordings at different tempos.
+- [Pollstack](https://4hmed-n.github.io/pollstack/new/) — Share a survey and follow responses across devices.
+- [Retrieval Lab](https://github.com/4hmed-n/retrieval-lab) — Compare keyword and vector search on the same queries.
 
 <details>
-<summary>Three places to start in the code</summary>
+<summary>More projects</summary>
 
-- [Street layout](https://github.com/4hmed-n/repo-city/blob/main/src/core/layout.ts) — How a directory tree becomes a city map.
-- [Water shader](https://github.com/4hmed-n/repo-city/blob/main/src/scene/waterShader.ts) — How ripples catch the sun and reflect the sky.
-- [Camera flight](https://github.com/4hmed-n/repo-city/blob/main/src/scene/cameraFlight.ts) — How the camera travels between buildings.
+[Seven Days](https://4hmed-n.github.io/sevendays/) · [MeshDiet](https://4hmed-n.github.io/meshdiet/) · [Filebox](https://4hmed-n.github.io/filebox/) · [Myo-AI](https://github.com/4hmed-n/Myo-AI) · [ReliaBench](https://github.com/4hmed-n/reliabench) · [MCPScan](https://github.com/4hmed-n/mcpscan) · [Consolor](https://github.com/4hmed-n/Consolor)
 
 </details>
 
-## Try in your browser
+## Stack
 
-| Project | What you can do | Source |
-| --- | --- | --- |
-| [Tinyworld](https://4hmed-n.github.io/tinyworld/) | Race friends for gold on a shared island. | [Code](https://github.com/4hmed-n/tinyworld) |
-| [Pitchline](https://4hmed-n.github.io/pitchline/) | Compare pitch across recordings at different tempos. | [Code](https://github.com/4hmed-n/pitchline) |
-| [Seven Days](https://4hmed-n.github.io/sevendays/) | Explore 13 scenes with glass, waves, swarms and orbits. | [Code](https://github.com/4hmed-n/sevendays) |
-| [MeshDiet](https://4hmed-n.github.io/meshdiet/) | Inspect a 3D model and reduce its file size. | [Code](https://github.com/4hmed-n/meshdiet) |
-| [Pollstack](https://4hmed-n.github.io/pollstack/new/) | Share a survey and follow results across devices. | [Code](https://github.com/4hmed-n/pollstack) |
-| [Filebox](https://4hmed-n.github.io/filebox/) | Work with PDFs, images and data without uploading them. | [Code](https://github.com/4hmed-n/filebox) |
-
-## Search and machine learning
-
-- **[Retrieval Lab](https://github.com/4hmed-n/retrieval-lab)** — How do keyword, vector and hybrid search rank results for the same query?
-- **[ReliaBench](https://github.com/4hmed-n/reliabench)** — Does a language model change its answer when you rephrase the question?
-- **[Myo-AI](https://github.com/4hmed-n/Myo-AI)** — How can a model combine different types of data to estimate cardiovascular risk?
-
-<details>
-<summary>More projects and tools</summary>
-
-[Campus timetable](https://github.com/4hmed-n/kfueit-tt) · [Terminal themes](https://github.com/4hmed-n/Consolor) · [MCP scanner](https://github.com/4hmed-n/mcpscan) · [Desktop utility](https://github.com/4hmed-n/un-idle) · [Portfolio source](https://github.com/4hmed-n/react-frontend-production)
-
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Python, JavaScript, TypeScript, SQL, HTML |
-| **Web** | React, Next.js, Vite, Tailwind CSS, Three.js |
-| **Backend & Databases** | Node.js, PostgreSQL, Supabase, Docker, PM2 |
-| **AI & Automation** | Ollama, n8n |
-| **Data & ML** | Pandas, NumPy, scikit-learn, TensorFlow, Keras |
-| **Big Data & Visualization** | PySpark, Dask, BigQuery, Plotly, Jupyter |
-| **Tools** | Git, GitHub, Google Colab, Vercel, pnpm |
-
-</details>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/typescript-dark.svg">
+  <img src="assets/icons/typescript-light.svg" width="84" alt="TypeScript">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/react-dark.svg">
+  <img src="assets/icons/react-light.svg" width="84" alt="React">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/threedotjs-dark.svg">
+  <img src="assets/icons/threedotjs-light.svg" width="84" alt="Three.js">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextdotjs-dark.svg">
+  <img src="assets/icons/nextdotjs-light.svg" width="84" alt="Next.js">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodedotjs-dark.svg">
+  <img src="assets/icons/nodedotjs-light.svg" width="84" alt="Node.js">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg">
+  <img src="assets/icons/python-light.svg" width="84" alt="Python">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/postgresql-dark.svg">
+  <img src="assets/icons/postgresql-light.svg" width="84" alt="PostgreSQL">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons/docker-dark.svg">
+  <img src="assets/icons/docker-light.svg" width="84" alt="Docker">
+</picture>
+</p>
 
 ## GitHub activity
 
-**602 contributions** · **574 commits** · **11 pull requests**<br>
-1 Jan – 23 Dec 2026 · [Latest weekly report](https://github.com/4hmed-n/4hmed-n/blob/profile-activity/README.md)
+<img src="https://raw.githubusercontent.com/4hmed-n/4hmed-n/profile-activity/profile-night-green.svg" width="100%" alt="Daily contributions over the last 365 days">
 
-<details>
-<summary>Monthly contributions and commit graph</summary>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4hmed-n/4hmed-n/profile-activity/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/4hmed-n/4hmed-n/profile-activity/activity-light.svg" width="660" alt="Share of commits, code reviews, issues and pull requests over the last 365 days">
+</picture>
+</p>
 
-The first column counts all contributions. The bars show commits.
-
-```text
-     All   Commits
-Jan   80     72  ██▉
-Feb  296    295  ████████████
-Mar    0      0
-Apr    0      0
-May    0      0
-Jun    1      1  ▏
-Jul    0      0
-Aug    0      0
-Sep    0      0
-Oct    0      0
-Nov   17     15  ▋
-Dec  208    191  ███████▊
-```
-
-</details>
+<img src="assets/footer.svg" width="100%" alt="">
